@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN BISTRIȚA - Revista Digitală de Cultură Urbană</title>
+    <meta name="description" content="Revista digitală de cultură urbană din Bistrița - arhitectură, muzică, artă stradală, sport urban și radio">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#hero" class="logo">URBAN BISTRIȚA</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <nav class="nav" id="mainNav">
+                <a href="#hero" class="nav-link">ACASĂ</a>
+                <a href="#arte" class="nav-link">7 ARTE</a>
+                <a href="#sports" class="nav-link">URBAN SPORTS</a>
+                <a href="#radio" class="nav-link">RADIO</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Parallax -->
+    <section id="hero" class="hero-parallax">
+        <div class="parallax-container">
+            <!-- Full width parallax image -->
+            <div class="parallax-image-full" data-speed="0.5">
+                <img src="/placeholder.svg?height=900&width=1600" alt="Urban skateboarding">
+                <div class="parallax-overlay">
+                    <h1 class="parallax-title">URBAN BISTRIȚA</h1>
+                    <p class="parallax-subtitle">Cultura străzii. Arta mișcării. Vocea orașului.</p>
+                </div>
+            </div>
+
+            <!-- Magazine-style grid with smaller parallax images -->
+            <div class="magazine-grid">
+                <div class="magazine-card" data-speed="0.3">
+                    <img src="/placeholder.svg?height=500&width=600" alt="Arhitectură urbană">
+                    <div class="magazine-content">
+                        <span class="magazine-tag">ARHITECTURĂ</span>
+                        <h3 class="magazine-title">Brutalismul Nostalgic</h3>
+                    </div>
+                </div>
+
+                <div class="magazine-card" data-speed="0.4">
+                    <img src="/placeholder.svg?height=500&width=600" alt="Street art">
+                    <div class="magazine-content">
+                        <span class="magazine-tag">ARTĂ STRADALĂ</span>
+                        <h3 class="magazine-title">Culoare pe Beton</h3>
+                    </div>
+                </div>
+
+                <div class="magazine-card large" data-speed="0.2">
+                    <img src="/placeholder.svg?height=700&width=800" alt="Muzică urbană">
+                    <div class="magazine-content">
+                        <span class="magazine-tag">MUZICĂ</span>
+                        <h3 class="magazine-title">Sunetele Subterane</h3>
+                        <p class="magazine-desc">De la jazz experimental la hip-hop autohton</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacer -->
+    <div style="height: 4rem;"></div>
+
+    <!-- 7 Arts Section -->
+    <section id="arte" class="arts-section">
+        <div class="arts-container">
+            <div class="arts-header">
+                <div class="arts-number">07</div>
+                <h2 class="arts-title">Arte ale<br>Urbanului</h2>
+            </div>
+
+            <!-- Arts Grid -->
+            <div class="arts-grid">
+                <!-- Architecture -->
+                <article class="art-card" data-scroll-reveal>
+                    <div class="art-image">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Arhitectură">
+                    </div>
+                    <div class="art-content">
+                        <div class="art-meta">
+                            <span class="art-category">ARHITECTURĂ</span>
+                            <span class="art-number">01</span>
+                        </div>
+                        <h3 class="art-title">Brutalismul Nostalgic</h3>
+                        <p class="art-description">Geometrii de beton care definesc skyline-ul. O incursiune în moștenirea arhitecturală a Bistriței moderne.</p>
+                        <a href="#" class="art-link">Explorează →</a>
+                    </div>
+                </article>
+
+                <!-- Music -->
+                <article class="art-card" data-scroll-reveal>
+                    <div class="art-image">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Muzică">
+                    </div>
+                    <div class="art-content">
+                        <div class="art-meta">
+                            <span class="art-category">MUZICĂ</span>
+                            <span class="art-number">02</span>
+                        </div>
+                        <h3 class="art-title">Sunetele Subterane</h3>
+                        <p class="art-description">De la jazz experimental la hip-hop autohton. Descoperă vocile care definesc scena underground.</p>
+                        <a href="#" class="art-link">Ascultă →</a>
+                    </div>
+                </article>
+
+                <!-- Poetry -->
+                <article class="art-card" data-scroll-reveal>
+                    <div class="art-image">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Poezie">
+                    </div>
+                    <div class="art-content">
+                        <div class="art-meta">
+                            <span class="art-category">POEZIE</span>
+                            <span class="art-number">03</span>
+                        </div>
+                        <h3 class="art-title">Versuri pe Pereți</h3>
+                        <p class="art-description">Când cuvintele se întâlnesc cu strada. Poezie urbană care transformă spațiile în experiențe.</p>
+                        <a href="#" class="art-link">Citește →</a>
+                    </div>
+                </article>
+
+                <!-- Visual Arts -->
+                <article class="art-card" data-scroll-reveal>
+                    <div class="art-image">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Arte vizuale">
+                    </div>
+                    <div class="art-content">
+                        <div class="art-meta">
+                            <span class="art-category">ARTE VIZUALE</span>
+                            <span class="art-number">04</span>
+                        </div>
+                        <h3 class="art-title">Muralele din spatele blocurilor</h3>
+                        <p class="art-description">Noua estetică urbană prinde viață pe pereții uitați ai orașului.</p>
+                        <a href="#" class="art-link">Descoperă →</a>
+                    </div>
+                </article>
+
+                <!-- Cinema -->
+                <article class="art-card" data-scroll-reveal>
+                    <div class="art-image">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Cinema">
+                    </div>
+                    <div class="art-content">
+                        <div class="art-meta">
+                            <span class="art-category">CINEMATOGRAFIE</span>
+                            <span class="art-number">05</span>
+                        </div>
+                        <h3 class="art-title">Documentar: O zi în oraș</h3>
+                        <p class="art-description">Poveștile artizanilor locali prinse pe peliculă, realitatea urbană nefiltrată.</p>
+                        <a href="#" class="art-link">Vizionează →</a>
+                    </div>
+                </article>
+
+                <!-- Dance -->
+                <article class="art-card" data-scroll-reveal>
+                    <div class="art-image">
+                        <img src="/placeholder.svg?height=500&width=600" alt="Dans">
+                    </div>
+                    <div class="art-content">
+                        <div class="art-meta">
+                            <span class="art-category">DANS</span>
+                            <span class="art-number">06</span>
+                        </div>
+                        <h3 class="art-title">Battle-uri în piață</h3>
+                        <p class="art-description">Hip-hop culture în BN - când mișcarea devine artă și comunitate.</p>
+                        <a href="#" class="art-link">Urmărește →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacer -->
+    <div style="height: 6rem; background: var(--color-background);"></div>
+
+    <!-- Urban Sports Section -->
+    <section id="sports" class="sports-section">
+        <div class="sports-container">
+            <!-- Section Header -->
+            <div class="section-intro">
+                <h2 class="section-title-large">Urban Sports</h2>
+                <p class="section-subtitle-large">Mișcare. Comunitate. Libertate.</p>
+            </div>
+
+            <!-- Featured Sport Story -->
+            <div class="sports-hero-story">
+                <div class="sports-image-wrapper-large" data-speed="0.3">
+                    <img src="/placeholder.svg?height=800&width=1400" alt="Skater în Bistrița" class="sports-image-large">
+                    <div class="edition-badge">Ediția de Iarnă</div>
+                </div>
+                <div class="sports-story-content">
+                    <span class="sports-category">Urban Sports / Skate Park BN</span>
+                    <h2 class="sports-story-title">Liniile orașului: Noua scenă de Skate din Bistrița</h2>
+                    <p class="sports-story-description">De la pietonalele istorice la parcurile moderne, comunitatea locală redefinește mișcarea urbană sub privirea Sugăletelor. Fiecare bordură, fiecare scară devine o pânză pentru exprimarea prin mișcare.</p>
+                </div>
+            </div>
+
+            <!-- Sports Grid -->
+            <div class="sports-disciplines-grid">
+                <article class="sport-card" data-scroll-reveal>
+                    <div class="sport-image-wrapper">
+                        <img src="/placeholder.svg?height=400&width=500" alt="Parkour">
+                    </div>
+                    <div class="sport-content">
+                        <h3 class="sport-category">PARKOUR</h3>
+                        <p class="sport-title">Arhitectura ca traseu de antrenament</p>
+                        <p class="sport-text">Zidurile cetății transformate în parcurs de free running.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card" data-scroll-reveal>
+                    <div class="sport-image-wrapper">
+                        <img src="/placeholder.svg?height=400&width=500" alt="Street Basketball">
+                    </div>
+                    <div class="sport-content">
+                        <h3 class="sport-category">STREET BASKETBALL</h3>
+                        <p class="sport-title">3x3: Turneele de vară</p>
+                        <p class="sport-text">Centrul vechi animat de competiții de street ball.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card" data-scroll-reveal>
+                    <div class="sport-image-wrapper">
+                        <img src="/placeholder.svg?height=400&width=500" alt="BMX">
+                    </div>
+                    <div class="sport-content">
+                        <h3 class="sport-category">BMX</h3>
+                        <p class="sport-title">Pe două roți</p>
+                        <p class="sport-text">Comunitatea BMX din Bistrița explorează fiecare colț al orașului.</p>
+                    </div>
+                </article>
+
+                <article class="sport-card" data-scroll-reveal>
+                    <div class="sport-image-wrapper">
+                        <img src="/placeholder.svg?height=400&width=500" alt="Roller Skating">
+                    </div>
+                    <div class="sport-content">
+                        <h3 class="sport-category">ROLLER SKATING</h3>
+                        <p class="sport-title">Sesiuni nocturne</p>
+                        <p class="sport-text">Pe patine prin pietonalele iluminate ale Bistriței.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Community Stats -->
+            <div class="community-highlight">
+                <div class="community-stats-wrapper">
+                    <h3 class="community-stats-title">Comunitatea Urban Sports BN</h3>
+                    <div class="community-stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Membri activi</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Evenimente lunare</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Locații în oraș</div>
+                        </div>
+                    </div>
+                    <p class="community-description">Ne adunăm în fiecare weekend pentru sesiuni de skate, parkour și street basketball. Toți sunt bine veniți, de la începători la profesioniști.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spacer -->
+    <div style="height: 6rem; background: var(--color-background);"></div>
+
+    <!-- Radio Section -->
+    <section id="radio" class="radio-section">
+        <div class="radio-container">
+            <div class="radio-content">
+                <div class="radio-badge">LIVE</div>
+                <h2 class="radio-title">URBAN<br>RADIO</h2>
+                <p class="radio-description">24/7 sunet direct din inima orașului. Podcast-uri, interviuri și muzică care definește cultura urbană bistrițeană.</p>
+                
+                <div class="radio-controls">
+                    <button class="radio-button play-button" id="playButton">
+                        <span class="button-icon">▶</span>
+                        <span class="button-text">PLAY LIVE</span>
+                    </button>
+                    <button class="radio-button">
+                        <span class="button-text">PODCAST-URI</span>
+                    </button>
+                </div>
+
+                <div class="radio-now-playing" id="nowPlaying">
+                    <div class="now-playing-label">ACUM PE RADIO</div>
+                    <div class="now-playing-track">The Midnight Sessions - EP 12</div>
+                    <div class="now-playing-artist">cu Alex Mureșan</div>
+                </div>
+            </div>
+
+            <div class="radio-visualizer">
+                <div class="visualizer-bars">
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                    <div class="visualizer-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">URBAN BISTRIȚA</h3>
+                    <p class="footer-tagline">Cultură. Artă. Comunitate.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Explorează</h4>
+                        <ul class="footer-list">
+                            <li><a href="#hero">Acasă</a></li>
+                            <li><a href="#arte">7 Arte</a></li>
+                            <li><a href="#sports">Urban Sports</a></li>
+                            <li><a href="#radio">Urban Radio</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Social</h4>
+                        <ul class="footer-list">
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">YouTube</a></li>
+                            <li><a href="#">Spotify</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Contact</h4>
+                        <ul class="footer-list">
+                            <li>Bistrița, România</li>
+                            <li>contact@urbanbn.ro</li>
+                            <li>+40 123 456 789</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Urban Bistrița. Toate drepturile rezervate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
